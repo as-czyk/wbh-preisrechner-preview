@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #DD0B3B;
+  --color-primary-foreground: #ffffff;
+  --color-background: #FFFFFF;
+  --color-foreground: #000000;
+  --color-muted: #E6E6E6;
+  --color-overlay: rgba(0, 0, 0, 0.16);
+  --font-sans: "Fira Sans", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Step slide animations */
+@keyframes slideInFromRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInFromLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.animate-slide-right {
+  animation: slideInFromRight 0.3s ease-out;
+}
+.animate-slide-left {
+  animation: slideInFromLeft 0.3s ease-out;
+}
